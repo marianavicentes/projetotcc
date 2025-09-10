@@ -4,7 +4,124 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Acervo Digital</title>
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Reset básico de estilos */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    .container {
+      width: 80%;
+      margin: 0 auto;
+    }
+
+    /* Cabeçalho */
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      text-align: center;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.2em;
+    }
+
+    nav ul li a:hover {
+      color: #f39c12;
+    }
+
+    /* Seção de Introdução */
+    .intro {
+      background-color: #fff;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-size: 2em;
+      color: #333;
+    }
+
+    .intro p {
+      font-size: 1.2em;
+      color: #666;
+    }
+
+    /* Seção de Itens */
+    .items {
+      padding: 40px 0;
+      background-color: #fff;
+    }
+
+    .items h2 {
+      font-size: 2.5em;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .item-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .item {
+      background-color: #eee;
+      padding: 20px;
+      width: 30%;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .item h3 {
+      font-size: 1.5em;
+      margin-top: 15px;
+    }
+
+    .item p {
+      color: #666;
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
   <!-- Cabeçalho -->
